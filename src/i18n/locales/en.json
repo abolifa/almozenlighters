@@ -1,0 +1,87 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "title": "Al-Muzn Company",
+    "subtitle": "For importing sulfur and lighter supplies",
+    "description": "Specialized importing — quality, trust, and expertise in sulfur and ignition materials",
+    "button_more": "Learn More"
+  },
+  "about": {
+    "title": "Who Are We?",
+    "subtitle": "Al-Muzn Company for Importing Sulfur and Lighter Supplies",
+    "description_1": "We are a Libyan company specialized in importing ignition-related materials such as sulfur and lighter components, with a strict commitment to quality and safety standards to serve factories, companies, and markets across Libya.",
+    "description_2": "Al-Muzn relies on a trusted global network of suppliers to ensure professional-grade products including raw sulfur, matchsticks, and lighter components, along with precise and fast logistics services.",
+    "button_products": "Browse Our Products"
+  },
+  "why_us": {
+    "title": "Why Choose Us?",
+    "subtitle": "Choosing Al-Muzn means relying on expertise, quality, and consistency in the field of importing sulfur and lighter supplies across Libya.",
+
+    "items": {
+      "quality_title": "Trusted Quality",
+      "quality_desc": "We provide original products that meet global standards for safety and performance.",
+
+      "shipping_title": "Fast Shipping & Supply",
+      "shipping_desc": "A logistics network covering all of Libya with precise delivery times.",
+
+      "specialty_title": "Ignition Material Expertise",
+      "specialty_desc": "Expertise in importing sulfur, lighter supplies, and industrial ignition components.",
+
+      "experience_title": "Long-Standing Experience",
+      "experience_desc": "Deep market knowledge and strong global supplier connections ensure the best deals."
+    }
+  },
+  "products_section": {
+    "matches_title": "Matchsticks",
+    "matches_desc": "High-quality matchsticks suitable for homes, restaurants, and factories, ensuring stable performance and reliable ignition.",
+
+    "lighters_title": "Lighters",
+    "lighters_desc": "A variety of lighters including plastic, metal, and refillable models — all with excellent ignition quality.",
+
+    "coal_title": "Coal",
+    "coal_desc": "Imported high-quality coal used in cafés, restaurants, and shisha, offering long-lasting burn time."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We are happy to assist you with any inquiries about our products and services.",
+    "info_title": "Contact Information",
+    "location": "Misrata – Libya",
+    "phone": "+218 91 215 9528",
+    "email": "info@almazenlighters.com.ly",
+
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "message": "Your Message",
+      "submit": "Send Message",
+      "success": "✔️ Message sent successfully",
+      "error": "❌ Error sending the message"
+    }
+  },
+  "footer": {
+    "about_text": "Al-Muzn is a Libyan company specialized in importing sulfur and lighter supplies, offering high-quality products tailored to the Libyan market.",
+    "quick_links": "Quick Links",
+
+    "links": {
+      "home": "Home",
+      "about": "About Us",
+      "services": "Services",
+      "products": "Products",
+      "contact": "Contact Us"
+    },
+
+    "contact_title": "Contact Information",
+    "address": "Misrata – Libya",
+    "phone": "+218 91 215 9528",
+    "email": "info@almazenlighters.com.ly",
+
+    "follow_us": "Follow Us",
+    "copy": "All rights reserved — Al-Muzn Company"
+  }
+}
